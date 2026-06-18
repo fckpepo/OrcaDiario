@@ -128,3 +128,26 @@ Boa sorte com suas finanças! 🇧🇷
 ---
 
 **Nome do app:** OrçaDiário (sugestão premium brasileira: curto, moderno, confiável. Alternativas consideradas: "Orça", "DiaOrçado", "GranaDiária", "OrçaZen").
+
+## Este repositório
+
+Este é o repositório privado do projeto **OrçaDiário**.
+
+Contém todos os arquivos fonte Swift/SwiftUI/SwiftData.
+
+### Como usar a partir deste repo
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/OrcaDiario.git
+   cd OrcaDiario
+   ```
+
+2. Siga as instruções em "Como criar e rodar no Xcode" acima.
+
+### Estrutura no GitHub
+
+- `README.md` — esta documentação
+- `OrcaDiario/` — todos os arquivos fonte do app (Models, Views, Services, etc)
+- `.gitignore` — otimizado para projetos Xcode/Swift
+
