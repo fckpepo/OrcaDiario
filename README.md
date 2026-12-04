@@ -119,6 +119,8 @@ Tudo recalcula em tempo real conforme você adiciona despesas.
 
 ## Licença / Notas
 
+Licenciado sob a GNU AGPL-3.0 — veja LICENSE.
+
 App pessoal de produção pronto. Código limpo, moderno (Swift 6 ready), bem comentado, fácil de manter.
 
 Feito para você se sentir no controle como em uma boa planilha — só que nativo, rápido e lindo no iPhone.
